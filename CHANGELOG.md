@@ -2,6 +2,12 @@
 
 Cambios generados automáticamente a partir de Conventional Commits.
 
+## [1.9.1](https://github.com/llaurator/dotfiles/compare/v1.9.0...v1.9.1) (2026-11-30)
+
+### 🐛 Fixes
+
+* **zsh:** remove sudo alias and automatic git fetch ([f86b603](https://github.com/llaurator/dotfiles/commit/f86b6034a6a9ee031015ab4c28bec30b572d99b0))
+
 ## [1.9.0](https://github.com/llaurator/dotfiles/compare/v1.8.0...v1.9.0) (2026-11-24)
 
 ### ✨ Features
