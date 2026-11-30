@@ -8,9 +8,14 @@ unset DOTFILES_ZSH_COMPONENTS_FILE
 
 if [[ -n "${ZSH:-}" && -r "$ZSH/oh-my-zsh.sh" ]]; then
   ZSH_THEME=""
-  plugins=(git colored-man-pages extract sudo history-substring-search)
+  plugins=(git colored-man-pages extract sudo history-substring-search alias-finder)
   source "$ZSH/oh-my-zsh.sh"
 fi
+
+zstyle ':omz:plugins:alias-finder' autoload yes # disabled by default
+zstyle ':omz:plugins:alias-finder' longer yes # disabled by default
+zstyle ':omz:plugins:alias-finder' exact yes # disabled by default
+zstyle ':omz:plugins:alias-finder' cheaper yes # disabled by default
 
 [[ -r "${DOTFILES_P10K_THEME:-}" ]] && source "$DOTFILES_P10K_THEME"
 [[ -r "${DOTFILES_ZSH_AUTOSUGGESTIONS:-}" ]] && source "$DOTFILES_ZSH_AUTOSUGGESTIONS"
